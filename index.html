@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL-ZAHAB EDUCRE SCHOOL</title>
+    <meta name="description" content="Kam pesoon men miari taleem our behtreen tarbeat. AL-ZAHAB EDUCRE SCHOOL">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Top Banner (Free Admission Marquee) -->
+    <div class="top-banner">
+        <marquee behavior="scroll" direction="left" data-i18n="top-marquee">مفت داخلہ جاری ہے - آج ہی رابطہ کریں!
+        </marquee>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="glass-header">
+        <div class="logo-container">
+            <img src="alzahab school mono.jpg" alt="AL-ZAHAB EDUCRE SCHOOL Monogram" id="school-logo"
+                style="background: white;">
+            <div class="school-title">
+                <h1>AL-ZAHAB EDUCRE SCHOOL</h1>
+                <p class="slogan">Knowledge is Power</p>
+            </div>
+        </div>
+        <div class="nav-controls">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" data-i18n="nav-home">ہوم</a></li>
+                    <li><a href="#about" data-i18n="nav-about">ہمارے بارے میں</a></li>
+                    <li><a href="#campuses" data-i18n="nav-campuses">کیمپسز</a></li>
+                    <li><a href="#gallery" data-i18n="nav-gallery">گیلری</a></li>
+                </ul>
+            </nav>
+            <button id="lang-toggle" class="lang-btn">English</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- News Slider -->
+    <div class="news-ticker-container">
+        <div class="news-label" data-i18n="news-label">تازہ ترین خبریں</div>
+        <div class="news-slider">
+            <div class="news-content" id="news-content">
+                <!-- News items will be populated here from data.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in-up">
+            <h2><span data-i18n="hero-welcome">خوش آمدید</span><br><span class="highlight">AL-ZAHAB EDUCARE
+                    SCHOOL</span></h2>
+            <p class="mission-text" data-i18n="mission-text"
+                style="font-family: 'Jameel Noori Nastaleeq', 'Urdu Typesetting', Arial, sans-serif; font-size: 1.8rem; line-height: 2;">
+                "کم پیسوں میں معیاری تعلیم اور بہترین تربیت کرنا ہے، ہمارا ون کلاس کا بچہ اخبار پڑھ سکتا ہے۔"</p>
+            <a href="#about" class="cta-btn" data-i18n="learn-more">مزید جانیں</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2 class="section-title" data-i18n="leadership-title">قیادت اور وژن</h2>
+        <div class="leadership-cards">
+            <div class="card fade-in-up" style="animation-delay: 0.1s">
+                <div class="card-icon">👑</div>
+                <h3 data-i18n="founder-title">بانی (مرحوم)</h3>
+                <p class="name">Muhammad Aslam Khan</p>
+                <p class="desc" data-i18n="founder-desc">ایک دور اندیش رہنما جنہوں نے سب کے لیے سستی اور معیاری تعلیم کی
+                    بنیاد رکھی۔
+                </p>
+            </div>
+            <div class="card fade-in-up" style="animation-delay: 0.3s">
+                <!-- Placeholder for Chairman Image -->
+                <img src="https://via.placeholder.com/150x150/003366/ffffff?text=Chairman" alt="Chairman Image"
+                    id="chairman-img">
+                <h3 data-i18n="chairman-title">چیئرمین</h3>
+                <p class="name">Muhammad Imran Khan</p>
+                <p class="desc" data-i18n="chairman-desc">جدید تعلیمی طریقوں اور لگن کے ساتھ کمال کے مشن کو آگے بڑھا رہے
+                    ہیں۔</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campuses Section -->
+    <section id="campuses" class="campuses-section">
+        <h2 class="section-title text-white" data-i18n="campuses-title">ہماری برانچیں (5 کیمپس)</h2>
+        <div class="campus-grid">
+            <!-- Faisalabad Campuses -->
+            <div class="campus-card">
+                <div class="campus-badge">Main Campus</div>
+                <h3>Main Campus, Faisalabad</h3>
+                <p><strong>Address:</strong> Akbar town, B block, St # 3/4, Maik pur, Faisalabad, Punjab, Pakistan</p>
+                <p><strong>Cell:</strong> +923008660287, +923118660287</p>
+                <p><strong>Phone:</strong> 92418752122</p>
+            </div>
+            <div class="campus-card">
+                <h3>SR Campus, Faisalabad</h3>
+                <p><strong>Address:</strong> Dandi stop, main road, shekhupura road, Faisalabad, Punjab, Pakistan</p>
+                <p><strong>Cell:</strong> 03466644441</p>
+            </div>
+            <!-- Warbatan Campuses -->
+            <div class="campus-card">
+                <h3>Aaiza Campus</h3>
+                <p><strong>Address:</strong> Warbatan</p>
+            </div>
+            <div class="campus-card">
+                <h3>Haram Campus</h3>
+                <p><strong>Address:</strong> Warbatan</p>
+            </div>
+            <div class="campus-card">
+                <h3>Smart Campus</h3>
+                <p><strong>Address:</strong> Warbatan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parent Comments Slider (Moved to front/above gallery) -->
+    <section class="testimonials-section">
+        <h2 class="section-title" data-i18n="parents-title">والدین کے تاثرات</h2>
+        <div class="testimonial-slider-container">
+            <div class="testimonial-track" id="testimonial-track">
+                <!-- Comments injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Gallery -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title" data-i18n="gallery-title">میڈیا گیلری</h2>
+        <div class="gallery-tabs">
+            <button class="tab-btn active" onclick="switchGallery('pictures')" data-i18n="pic-gallery-btn">تصویری
+                گیلری</button>
+            <button class="tab-btn" onclick="switchGallery('videos')" data-i18n="vid-gallery-btn">ویڈیو گیلری</button>
+        </div>
+
+        <div id="picture-gallery" class="gallery-grid active-gallery">
+            <!-- Pictures will be injected here via JS -->
+        </div>
+
+        <div id="video-gallery" class="gallery-grid hidden-gallery">
+            <!-- Videos will be injected here via JS -->
+        </div>
+    </section>
+
+    <!-- Fullscreen Modal for Images -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <!-- Original location of Parent Comments - Removed from bottom -->
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> AL-ZAHAB EDUCRE SCHOOL. All Rights Reserved.</p>
+        <p><i>Knowledge is Power</i></p>
+    </footer>
+
+    <!-- Load Data first, then Logic -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
